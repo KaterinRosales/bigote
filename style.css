@@ -1,0 +1,81 @@
+body {
+    background-color: rgb(12, 32, 103);
+}
+
+.bigote {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    position: absolute;
+    color: rgb(146, 53, 30);
+    box-shadow: 170px 340px 0 0 currentColor, 310px 340px 0 0 currentColor;
+}
+
+.bigote::before {
+    content: " ";
+    position: absolute;
+    left: 50px;
+    top: 220px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 0 100%;
+    transform: rotate(-40deg);
+    transform-origin: right 210px;
+}
+
+.bigote::after {
+    content: " ";
+    position: absolute;
+    left: 400px;
+    top: 220px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 100% 0;
+    transform: rotate(40deg);
+    transform-origin: left 210px;
+}
+
+.bigote:hover {
+    transform: translateY(-10px);
+    animation: vibrar 0.2s infinite alternate;
+}
+
+.emoji{
+    width:650px;
+    height:650px;
+    background:#FFD93B;
+    border-radius:50%;
+    position:relative;
+}
+
+.ojo{
+    position:absolute;
+    width:150px;
+    height:170px;
+    background:white;
+    border-radius:50%;
+    border:5px solid black;
+}
+
+.ojo1{
+    left:110px;
+    top:130px;
+}
+
+.ojo2{
+    right:110px;
+    top:130px;
+}
+.ojo::after{
+    content:"";
+    position:absolute;
+    width:100px;
+    height:110px;
+    background:black;
+    border-radius:50%;
+    bottom:5px;
+    left:15px;
+}
+
